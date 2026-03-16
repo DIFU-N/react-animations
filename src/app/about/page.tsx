@@ -4,7 +4,7 @@ import PageTransition from "../animations/PageTransition";
 const About = () => {
   return (
     <PageTransition>
-      <div className="w-screen h-screen flex justify-center items-center">
+      <div className="h-full w-full flex justify-center items-center border-2">
         {/* <PositionAndMovement /> */}
         {/* <InteractiveButtons /> */}
         {/* <FeatureList /> */}

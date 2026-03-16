@@ -11,7 +11,7 @@ export default function AnimateWrapper({
 
   return (
     <AnimatePresence mode="wait">
-      <div key={pathname}>{children}</div>
+      <div key={pathname} className=" flex flex-col flex-1 min-h-0">{children}</div>
     </AnimatePresence>
   );
 }

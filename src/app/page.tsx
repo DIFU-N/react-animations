@@ -12,7 +12,7 @@ import PageTransition from "./animations/PageTransition";
 export default function Home() {
   return (
     <PageTransition>
-      <div className="w-screen h-screen flex justify-center items-center">
+      <div className="flex h-full w-full items-center justify-center">
         {/* <PositionAndMovement /> */}
         {/* <InteractiveButtons /> */}
         {/* <FeatureList /> */}

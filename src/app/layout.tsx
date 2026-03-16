@@ -30,8 +30,8 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased text-white flex min-h-screen min-w-screen flex-col bg-black`}
       >
         <AnimateWrapper>
-          <div className="text-purple-400">
-            <nav className="flex items-center justify-between p-[1rem 2rem] border-b-2 border-b-purple-700 backdrop-blur-md">
+          <div className="text-purple-400  flex flex-col flex-1 min-h-0">
+            <nav className="flex items-center justify-between border-b-2 border-b-purple-700 backdrop-blur-md">
               <div className="flex gap-4">
                 <Link href={"/"}>Home</Link>
                 <Link href={"/about"}>About</Link>
