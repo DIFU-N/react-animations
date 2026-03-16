@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Link from "next/link";
+import AnimateWrapper from "./animations/AnimateWrapper";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,9 +27,22 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased text-white flex min-h-screen min-w-screen flex-col bg-black`}
       >
-        {children}
+        <AnimateWrapper>
+          <div className="text-purple-400">
+            <nav className="flex items-center justify-between p-[1rem 2rem] border-b-2 border-b-purple-700 backdrop-blur-md">
+              <div className="flex gap-4">
+                <Link href={"/"}>Home</Link>
+                <Link href={"/about"}>About</Link>
+                <Link href={"/contact"}>Contact</Link>
+              </div>
+            </nav>
+
+            {/* <AnimatedRoutes /> */}
+          </div>
+          {children}
+        </AnimateWrapper>
       </body>
     </html>
   );
